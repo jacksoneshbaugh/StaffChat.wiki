@@ -9,5 +9,5 @@ _staffchat.use_: See and participate in StaffChat.
 
 ## CONFIG
   ### Placeholders:
-    _%player%_ - Gets the chatting player.
-    _%message%_ - Gets the chatted message.
+    %player% - Gets the chatting player.
+    %message% - Gets the chatted message.
